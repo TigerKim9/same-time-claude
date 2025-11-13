@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>클리커 게임</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🍪 쿠키 클리커 게임</h1>
+
+        <div class="game-area">
+            <div class="stats">
+                <div class="stat-item">
+                    <h2>🍪 쿠키 개수</h2>
+                    <p class="cookie-count">0</p>
+                </div>
+                <div class="stat-item">
+                    <h3>초당 생산량</h3>
+                    <p class="cookies-per-second">0 쿠키/초</p>
+                </div>
+            </div>
+
+            <div class="clicker-section">
+                <button class="cookie-button">
+                    <span class="cookie-emoji">🍪</span>
+                </button>
+                <p class="click-value">클릭당 +<span id="click-power">1</span> 쿠키</p>
+            </div>
+        </div>
+
+        <div class="shop">
+            <h2>🏪 상점</h2>
+            <div class="shop-items">
+                <div class="shop-item" data-upgrade="cursor">
+                    <div class="item-info">
+                        <h3>👆 커서</h3>
+                        <p class="item-description">클릭 파워 +1</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">15</span> 쿠키
+                    </button>
+                </div>
+
+                <div class="shop-item" data-upgrade="grandma">
+                    <div class="item-info">
+                        <h3>👵 할머니</h3>
+                        <p class="item-description">초당 +1 쿠키</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">100</span> 쿠키
+                    </button>
+                </div>
+
+                <div class="shop-item" data-upgrade="farm">
+                    <div class="item-info">
+                        <h3>🌾 농장</h3>
+                        <p class="item-description">초당 +8 쿠키</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">1100</span> 쿠키
+                    </button>
+                </div>
+
+                <div class="shop-item" data-upgrade="mine">
+                    <div class="item-info">
+                        <h3>⛏️ 광산</h3>
+                        <p class="item-description">초당 +47 쿠키</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">12000</span> 쿠키
+                    </button>
+                </div>
+
+                <div class="shop-item" data-upgrade="factory">
+                    <div class="item-info">
+                        <h3>🏭 공장</h3>
+                        <p class="item-description">초당 +260 쿠키</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">130000</span> 쿠키
+                    </button>
+                </div>
+
+                <div class="shop-item" data-upgrade="bank">
+                    <div class="item-info">
+                        <h3>🏦 은행</h3>
+                        <p class="item-description">초당 +1400 쿠키</p>
+                        <p class="item-count">보유: <span class="count">0</span>개</p>
+                    </div>
+                    <button class="buy-button">
+                        <span class="price">1400000</span> 쿠키
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
